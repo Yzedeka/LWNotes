@@ -1,0 +1,11 @@
+# Rust build output
+/target/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local exported notes
+*.lw
